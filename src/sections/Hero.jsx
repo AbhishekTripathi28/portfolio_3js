@@ -12,7 +12,7 @@ function Hero() {
   const isMobile = useMediaQuery({ maxWidth: 853 });
   return (
     <section id="home" className="flex justify-center items-start  md:justify-start md:items-start min-h-screen overflow-hidden c-space ">
-      <ParallaxBackground />
+      {/* <ParallaxBackground /> */}
       <div className=" grid grid-rows-2 ">
       <HeroText />
       <div className="h-full w-full z-10">

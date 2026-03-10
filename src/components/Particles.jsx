@@ -1,5 +1,7 @@
 import { twMerge } from "tailwind-merge";
 import React, { useEffect, useRef, useState } from "react";
+import { useStarfield } from "../hooks/useStarfield";
+import { useScrollReveal } from "../hooks/useScrollReveal";
 
 function MousePosition() {
   const [mousePosition, setMousePosition] = useState({
@@ -61,6 +63,13 @@ export const Particles = ({
   const dpr = typeof window !== "undefined" ? window.devicePixelRatio : 1;
   const rafID = useRef(null);
   const resizeTimeout = useRef(null);
+
+
+  // Three.js parallax starfield
+  useStarfield(canvasRef)
+
+  // IntersectionObserver scroll reveals
+  useScrollReveal()
 
   useEffect(() => {
     if (canvasRef.current) {

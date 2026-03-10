@@ -46,14 +46,14 @@ function About() {
     },
   ];
   return (
-    <section className="relative c-space section-spacing" id="about">
-      <Particles
+    <section className=" c-space section-spacing" id="about">
+      {/* <Particles
         className="absolute inset-0 -z-50"
         quantity={100}
         ease={80}
         color={"#ffffff"}
         refresh
-      />
+      /> */}
       <div className=" flex justify-start items-center flex-col  md:w-[100%]">
         <h2 className="text-heading self-start">About me</h2>
         <div className="grid grid-cols-1 gap-4 md:grid-cols-6 md:auto-rows-[18rem] mt-12 md:w-[90%] lg:w-[80%]">
